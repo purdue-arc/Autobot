@@ -28,5 +28,4 @@ class Weapons(Enum):
     max_weapon_motor = 40000            #RPM
     friction_coefficient = auto()       #calculate it later
 
-class KalmanFiltering(Enum):
-    # add bullshit later
+#class KalmanFiltering(Enum):
